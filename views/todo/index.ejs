@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODOアプリ V1</title>
+    <link rel="stylesheet" href="/todo/style.css">
+    <script src="/todo/app.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <header class="app-header">
+            <p class="version">TODO APP / VERSION 1</p>
+            <h1>TODOリスト</h1>
+            <p class="subtitle">今日やることを管理しよう。</p>
+        </header>
+
+        <form id="todo-form">
+            <input
+                type="text"
+                id="todo-title"
+                name="title"
+                placeholder="新しいTODOを入力"
+                aria-label="TODOのタイトル"
+                maxlength="100"
+                required
+            >
+            <button type="submit" id="add-button">
+                ＋ 登録
+            </button>
+        </form>
+
+        <p id="error-message" role="alert" hidden></p>
+
+        <section class="todo-section">
+            <div class="section-header">
+                <h2>タスク一覧</h2>
+                <span id="todo-count"></span>
+            </div>
+
+            <p id="loading-message" role="status">
+                読み込み中...
+            </p>
+
+            <p id="empty-message" hidden>
+                TODOがありません
+            </p>
+
+            <ul id="todo-list"></ul>
+        </section>
+
+        <footer>
+            TODOアプリ V1
+        </footer>
+    </main>
+</body>
+</html>
